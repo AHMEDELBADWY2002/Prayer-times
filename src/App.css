@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+html {
+  direction: rtl;
+}
+section {
+  background-image: url("./assits/bg.jpg");
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+   font-size: 1.4rem;
+}
+
+.container {
+  width: 650px;
+  background-color: rgba(247, 134, 5, 0.137);
+  align-items: center;
+  padding: 30px 40px;
+  margin-right: 15%;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(247, 134, 5, 0.233);
+  border-radius: 10px;
+}
+section .container .top_sec {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+section .container .top_sec .city select {
+  width: 250px;
+  height: 40px;
+  color: white;
+  background-color: rgb(207, 140, 40);
+  border-radius: 7px;
+  outline: none;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-weight: 600 ;
+}
+section .container .top_sec{
+  border-bottom: 1px solid rgba(252, 151, 0, 0.096);
+  margin-bottom: 20px;
+}
+section .container .top_sec .date {
+  width: 250px;
+}
+section .container .timings{
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(207, 140, 40);
+  border-radius: 5px;
+  padding: 7px 10px;
+  margin:20px 0 ;
+}
+.spinner{
+  background-color: rgb(94, 70, 26);
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
