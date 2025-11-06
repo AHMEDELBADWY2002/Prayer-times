@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Prayer-times/static/css/main.51482fe4.css",
+    "main.js": "/Prayer-times/static/js/main.a7b6e123.js",
+    "static/js/453.962e679e.chunk.js": "/Prayer-times/static/js/453.962e679e.chunk.js",
+    "static/media/bg.jpg": "/Prayer-times/static/media/bg.3a97572e19a67d389b4a.jpg",
+    "index.html": "/Prayer-times/index.html",
+    "main.51482fe4.css.map": "/Prayer-times/static/css/main.51482fe4.css.map",
+    "main.a7b6e123.js.map": "/Prayer-times/static/js/main.a7b6e123.js.map",
+    "453.962e679e.chunk.js.map": "/Prayer-times/static/js/453.962e679e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.51482fe4.css",
+    "static/js/main.a7b6e123.js"
+  ]
+}
